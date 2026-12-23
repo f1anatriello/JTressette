@@ -11,10 +11,27 @@ Sapienza University of Rome.
 ## Features
 
 - **Game modes:** 1 vs 1 against one AI player, or 2 vs 2 with an AI teammate against two AI opponents
-- **AI players** that follow suit when they can and pause a few seconds before playing, like a human would
+- **AI players** with a simple rule-based strategy: they follow suit when they can, otherwise play any card, and wait a few seconds before playing like a human would
 - **Player profiles:** login by nickname, custom avatar, games played / won / lost, saved between sessions
 - **Leaderboard** of all local players
 - Neapolitan card deck, table graphics and sound effects
+
+## The game in short
+
+Tressette is played with a 40-card Neapolitan deck (suits: coppe, denari, bastoni, spade). Players must follow the
+suit led whenever they can, and the highest card of that suit takes the trick. Card strength, from highest to
+lowest, is 3, 2, Ace, King, Knight, Jack, 7, 6, 5, 4. In this implementation one game is a single hand: the Ace is
+worth 1 point, the 3, 2 and face cards are worth ⅓ of a point each, and the lower cards are worth nothing. The
+player or team with more points wins.
+
+## Built with
+
+- **Java SE only, no external libraries**
+- **Swing / AWT** for the interface, `javax.imageio` for card and avatar images
+- **`javax.sound.sampled`** for sound effects
+- **Java Platform Module System** (`module Tressette`, `requires java.desktop`)
+- Collections and the **Stream API** for game state and scoring
+- Plain-text file I/O for saving player profiles
 
 ## Design
 
