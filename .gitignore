@@ -1,6 +1,15 @@
+# Build output
+bin/
+out/
 *.class
-*.png
-*.jpg
-*.txt
-*.csv
-bin/*
+
+# Local save file (created at first launch)
+utenti.txt
+
+# IDE
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
